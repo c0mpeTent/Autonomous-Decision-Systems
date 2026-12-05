@@ -10,6 +10,8 @@ This module implements a decentralized 5v5 autonomous soccer coordination engine
 
 ## Quick Start & Testing
 
+> **Platform Note:** Native **Windows** is not supported by the `rcssserver` and proxy binaries. Run on **macOS (Apple Silicon)**, **`x86_64` Linux** (`glibc >= 2.29`), or **WSL2 (Ubuntu 20.04+)** on Windows using the Linux instructions.
+
 1. **Install dependencies & download binaries** (from `adversarial-multiagent/simulator/`):
    ```bash
    pip install -r requirements.txt

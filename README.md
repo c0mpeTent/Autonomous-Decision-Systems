@@ -115,6 +115,8 @@ pip install -r requirements.txt
 
 ### 2. Module 1: Simulator Binaries & Match Execution
 
+> **Platform Compatibility Note:** The `rcssserver` and C++ proxy binaries for Module 1 are **not supported natively on Windows** — they require **macOS (Apple Silicon)** or **`x86_64` Linux** (`glibc >= 2.29`). Windows users should run Module 1 inside **WSL2 (Ubuntu 20.04+)** using the Linux setup below. *(Module 2 is pure Python/NumPy and runs natively on Windows, macOS, and Linux.)*
+
 **On macOS (Apple Silicon):**
 ```bash
 cd adversarial-multiagent/simulator/scripts
