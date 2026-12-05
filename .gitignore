@@ -6,7 +6,7 @@ __pycache__/
 venv/
 *.egg-info/
 
-# Simulator logs & generated binaries
+# Simulator logs & generated binaries (Module 1)
 adversarial-multiagent/simulator/logs/
 adversarial-multiagent/simulator/runlogs/
 adversarial-multiagent/simulator/peer-state/
@@ -18,3 +18,6 @@ adversarial-multiagent/simulator/service_pb2.py
 adversarial-multiagent/simulator/service_pb2.pyi
 adversarial-multiagent/simulator/service_pb2_grpc.py
 adversarial-multiagent/agent/benchmarks/logs/
+
+# Evaluation rollout outputs (Module 2)
+reinforcement-learning/**/outputs/
