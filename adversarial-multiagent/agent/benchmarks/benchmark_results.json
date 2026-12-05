@@ -1,0 +1,683 @@
+{
+  "vs_full": [
+    {
+      "series": "VS_FULL",
+      "match_num": 1,
+      "left_team": "FINAL_AGENT",
+      "right_team": "FULL",
+      "score_str": "FULL 3-1 FINAL_AGENT",
+      "l_score": 3,
+      "r_score": 1,
+      "goals": [
+        {
+          "cycle": 173,
+          "side": "l",
+          "team": "FINAL_AGENT"
+        },
+        {
+          "cycle": 414,
+          "side": "r",
+          "team": "FULL"
+        },
+        {
+          "cycle": 558,
+          "side": "l",
+          "team": "FINAL_AGENT"
+        },
+        {
+          "cycle": 1265,
+          "side": "l",
+          "team": "FINAL_AGENT"
+        }
+      ],
+      "possession": {
+        "left_ball": 16.3,
+        "right_ball": 15.0,
+        "loose": 68.7
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "FULL 3-1 FINAL_AGENT",
+        "cycles": 1849
+      },
+      "duration_sec": 50.3,
+      "replay": "2026-10-29_15-50-00_FINAL_AGENT_vs_FULL.rcg"
+    },
+    {
+      "series": "VS_FULL",
+      "match_num": 2,
+      "left_team": "FULL",
+      "right_team": "FINAL_AGENT",
+      "score_str": "FINAL_AGENT 0-4 FULL",
+      "l_score": 0,
+      "r_score": 4,
+      "goals": [
+        {
+          "cycle": 219,
+          "side": "r",
+          "team": "FINAL_AGENT"
+        },
+        {
+          "cycle": 659,
+          "side": "r",
+          "team": "FINAL_AGENT"
+        },
+        {
+          "cycle": 885,
+          "side": "r",
+          "team": "FINAL_AGENT"
+        },
+        {
+          "cycle": 1180,
+          "side": "r",
+          "team": "FINAL_AGENT"
+        }
+      ],
+      "possession": {
+        "left_ball": 14.2,
+        "right_ball": 13.6,
+        "loose": 72.3
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "FINAL_AGENT 0-4 FULL",
+        "cycles": 1759
+      },
+      "duration_sec": 50.3,
+      "replay": "2026-10-29_15-50-53_FULL_vs_FINAL_AGENT.rcg"
+    },
+    {
+      "series": "VS_FULL",
+      "match_num": 3,
+      "left_team": "FINAL_AGENT",
+      "right_team": "FULL",
+      "score_str": "FINAL_AGENT 0-0 FULL",
+      "l_score": 0,
+      "r_score": 0,
+      "goals": [],
+      "possession": {
+        "left_ball": 11.9,
+        "right_ball": 24.0,
+        "loose": 64.1
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "FINAL_AGENT 0-0 FULL",
+        "cycles": 1709
+      },
+      "duration_sec": 55.3,
+      "replay": "2026-10-29_15-51-45_FINAL_AGENT_vs_FULL.rcg"
+    },
+    {
+      "series": "VS_FULL",
+      "match_num": 4,
+      "left_team": "FULL",
+      "right_team": "FINAL_AGENT",
+      "score_str": "FULL 4-0 FINAL_AGENT",
+      "l_score": 4,
+      "r_score": 0,
+      "goals": [
+        {
+          "cycle": 177,
+          "side": "l",
+          "team": "FULL"
+        },
+        {
+          "cycle": 468,
+          "side": "l",
+          "team": "FULL"
+        },
+        {
+          "cycle": 705,
+          "side": "l",
+          "team": "FULL"
+        },
+        {
+          "cycle": 1014,
+          "side": "l",
+          "team": "FULL"
+        }
+      ],
+      "possession": {
+        "left_ball": 18.2,
+        "right_ball": 18.3,
+        "loose": 63.5
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "FULL 4-0 FINAL_AGENT",
+        "cycles": 1939
+      },
+      "duration_sec": 55.3,
+      "replay": "2026-10-29_15-52-43_FULL_vs_FINAL_AGENT.rcg"
+    },
+    {
+      "series": "VS_FULL",
+      "match_num": 5,
+      "left_team": "FINAL_AGENT",
+      "right_team": "FULL",
+      "score_str": "FINAL_AGENT 0-3 FULL",
+      "l_score": 0,
+      "r_score": 3,
+      "goals": [
+        {
+          "cycle": 610,
+          "side": "r",
+          "team": "FULL"
+        },
+        {
+          "cycle": 927,
+          "side": "r",
+          "team": "FULL"
+        },
+        {
+          "cycle": 1129,
+          "side": "r",
+          "team": "FULL"
+        }
+      ],
+      "possession": {
+        "left_ball": 11.9,
+        "right_ball": 18.4,
+        "loose": 69.7
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "FINAL_AGENT 0-3 FULL",
+        "cycles": 1709
+      },
+      "duration_sec": 50.3,
+      "replay": "2026-10-29_15-53-40_FINAL_AGENT_vs_FULL.rcg"
+    },
+    {
+      "series": "VS_FULL",
+      "match_num": 6,
+      "left_team": "FULL",
+      "right_team": "FINAL_AGENT",
+      "score_str": "FULL 1-1 FINAL_AGENT",
+      "l_score": 1,
+      "r_score": 1,
+      "goals": [
+        {
+          "cycle": 1233,
+          "side": "r",
+          "team": "FINAL_AGENT"
+        },
+        {
+          "cycle": 1344,
+          "side": "l",
+          "team": "FULL"
+        }
+      ],
+      "possession": {
+        "left_ball": 12.1,
+        "right_ball": 21.6,
+        "loose": 66.2
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "FULL 1-1 FINAL_AGENT",
+        "cycles": 1659
+      },
+      "duration_sec": 50.3,
+      "replay": "2026-10-29_15-54-33_FULL_vs_FINAL_AGENT.rcg"
+    },
+    {
+      "series": "VS_FULL",
+      "match_num": 7,
+      "left_team": "FINAL_AGENT",
+      "right_team": "FULL",
+      "score_str": "FINAL_AGENT 2-1 FULL",
+      "l_score": 2,
+      "r_score": 1,
+      "goals": [
+        {
+          "cycle": 245,
+          "side": "l",
+          "team": "FINAL_AGENT"
+        },
+        {
+          "cycle": 615,
+          "side": "r",
+          "team": "FULL"
+        },
+        {
+          "cycle": 1371,
+          "side": "l",
+          "team": "FINAL_AGENT"
+        }
+      ],
+      "possession": {
+        "left_ball": 16.4,
+        "right_ball": 17.3,
+        "loose": 66.2
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "FINAL_AGENT 2-1 FULL",
+        "cycles": 1739
+      },
+      "duration_sec": 187.0,
+      "replay": "2026-10-29_15-55-26_FINAL_AGENT_vs_FULL.rcg"
+    },
+    {
+      "series": "VS_FULL",
+      "match_num": 8,
+      "left_team": "FULL",
+      "right_team": "FINAL_AGENT",
+      "score_str": "FINAL_AGENT 1-1 FULL",
+      "l_score": 1,
+      "r_score": 1,
+      "goals": [
+        {
+          "cycle": 237,
+          "side": "l",
+          "team": "FULL"
+        },
+        {
+          "cycle": 956,
+          "side": "r",
+          "team": "FINAL_AGENT"
+        }
+      ],
+      "possession": {
+        "left_ball": 19.5,
+        "right_ball": 18.2,
+        "loose": 62.3
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "FINAL_AGENT 1-1 FULL",
+        "cycles": 1689
+      },
+      "duration_sec": 50.3,
+      "replay": "2026-10-29_15-58-35_FULL_vs_FINAL_AGENT.rcg"
+    },
+    {
+      "series": "VS_FULL",
+      "match_num": 9,
+      "left_team": "FINAL_AGENT",
+      "right_team": "FULL",
+      "score_str": "FULL 2-0 FINAL_AGENT",
+      "l_score": 2,
+      "r_score": 0,
+      "goals": [
+        {
+          "cycle": 639,
+          "side": "l",
+          "team": "FINAL_AGENT"
+        },
+        {
+          "cycle": 1353,
+          "side": "l",
+          "team": "FINAL_AGENT"
+        }
+      ],
+      "possession": {
+        "left_ball": 17.8,
+        "right_ball": 22.3,
+        "loose": 59.8
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "FULL 2-0 FINAL_AGENT",
+        "cycles": 1779
+      },
+      "duration_sec": 50.3,
+      "replay": "2026-10-29_15-59-27_FINAL_AGENT_vs_FULL.rcg"
+    },
+    {
+      "series": "VS_FULL",
+      "match_num": 10,
+      "left_team": "FULL",
+      "right_team": "FINAL_AGENT",
+      "score_str": "FULL 1-1 FINAL_AGENT",
+      "l_score": 1,
+      "r_score": 1,
+      "goals": [
+        {
+          "cycle": 285,
+          "side": "r",
+          "team": "FINAL_AGENT"
+        },
+        {
+          "cycle": 1371,
+          "side": "l",
+          "team": "FULL"
+        }
+      ],
+      "possession": {
+        "left_ball": 17.2,
+        "right_ball": 17.3,
+        "loose": 65.5
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "FULL 1-1 FINAL_AGENT",
+        "cycles": 1779
+      },
+      "duration_sec": 50.3,
+      "replay": "2026-10-29_16-00-20_FULL_vs_FINAL_AGENT.rcg"
+    }
+  ],
+  "self_play": [
+    {
+      "series": "SELF_PLAY",
+      "match_num": 1,
+      "left_team": "AGENT_LEFT",
+      "right_team": "AGENT_RIGHT",
+      "score_str": "AGENT_RIGHT 1-2 AGENT_LEFT",
+      "l_score": 1,
+      "r_score": 2,
+      "goals": [
+        {
+          "cycle": 414,
+          "side": "l",
+          "team": "AGENT_LEFT"
+        },
+        {
+          "cycle": 572,
+          "side": "r",
+          "team": "AGENT_RIGHT"
+        },
+        {
+          "cycle": 1228,
+          "side": "r",
+          "team": "AGENT_RIGHT"
+        }
+      ],
+      "possession": {
+        "left_ball": 9.4,
+        "right_ball": 26.6,
+        "loose": 64.0
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "AGENT_RIGHT 1-2 AGENT_LEFT",
+        "cycles": 1739
+      },
+      "duration_sec": 50.3,
+      "replay": "2026-10-29_16-01-12_AGENT_LEFT_vs_AGENT_RIGHT.rcg"
+    },
+    {
+      "series": "SELF_PLAY",
+      "match_num": 2,
+      "left_team": "AGENT_LEFT",
+      "right_team": "AGENT_RIGHT",
+      "score_str": "AGENT_RIGHT 1-1 AGENT_LEFT",
+      "l_score": 1,
+      "r_score": 1,
+      "goals": [
+        {
+          "cycle": 173,
+          "side": "l",
+          "team": "AGENT_LEFT"
+        },
+        {
+          "cycle": 1451,
+          "side": "r",
+          "team": "AGENT_RIGHT"
+        }
+      ],
+      "possession": {
+        "left_ball": 14.6,
+        "right_ball": 18.0,
+        "loose": 67.4
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "AGENT_RIGHT 1-1 AGENT_LEFT",
+        "cycles": 1629
+      },
+      "duration_sec": 50.3,
+      "replay": "2026-10-29_16-02-05_AGENT_LEFT_vs_AGENT_RIGHT.rcg"
+    },
+    {
+      "series": "SELF_PLAY",
+      "match_num": 3,
+      "left_team": "AGENT_LEFT",
+      "right_team": "AGENT_RIGHT",
+      "score_str": "AGENT_LEFT 1-1 AGENT_RIGHT",
+      "l_score": 1,
+      "r_score": 1,
+      "goals": [
+        {
+          "cycle": 376,
+          "side": "l",
+          "team": "AGENT_LEFT"
+        },
+        {
+          "cycle": 1275,
+          "side": "r",
+          "team": "AGENT_RIGHT"
+        }
+      ],
+      "possession": {
+        "left_ball": 11.8,
+        "right_ball": 19.5,
+        "loose": 68.8
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "AGENT_LEFT 1-1 AGENT_RIGHT",
+        "cycles": 1689
+      },
+      "duration_sec": 50.3,
+      "replay": "2026-10-29_16-02-58_AGENT_LEFT_vs_AGENT_RIGHT.rcg"
+    },
+    {
+      "series": "SELF_PLAY",
+      "match_num": 4,
+      "left_team": "AGENT_LEFT",
+      "right_team": "AGENT_RIGHT",
+      "score_str": "AGENT_LEFT 0-0 AGENT_RIGHT",
+      "l_score": 0,
+      "r_score": 0,
+      "goals": [],
+      "possession": {
+        "left_ball": 13.0,
+        "right_ball": 16.2,
+        "loose": 70.7
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "AGENT_LEFT 0-0 AGENT_RIGHT",
+        "cycles": 1559
+      },
+      "duration_sec": 50.3,
+      "replay": "2026-10-29_16-03-50_AGENT_LEFT_vs_AGENT_RIGHT.rcg"
+    },
+    {
+      "series": "SELF_PLAY",
+      "match_num": 5,
+      "left_team": "AGENT_LEFT",
+      "right_team": "AGENT_RIGHT",
+      "score_str": "AGENT_LEFT 1-2 AGENT_RIGHT",
+      "l_score": 1,
+      "r_score": 2,
+      "goals": [
+        {
+          "cycle": 535,
+          "side": "l",
+          "team": "AGENT_LEFT"
+        },
+        {
+          "cycle": 702,
+          "side": "r",
+          "team": "AGENT_RIGHT"
+        },
+        {
+          "cycle": 1183,
+          "side": "r",
+          "team": "AGENT_RIGHT"
+        }
+      ],
+      "possession": {
+        "left_ball": 10.7,
+        "right_ball": 22.9,
+        "loose": 66.3
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "AGENT_LEFT 1-2 AGENT_RIGHT",
+        "cycles": 1649
+      },
+      "duration_sec": 50.3,
+      "replay": "2026-10-29_16-04-43_AGENT_LEFT_vs_AGENT_RIGHT.rcg"
+    },
+    {
+      "series": "SELF_PLAY",
+      "match_num": 6,
+      "left_team": "AGENT_LEFT",
+      "right_team": "AGENT_RIGHT",
+      "score_str": "AGENT_LEFT 0-0 AGENT_RIGHT",
+      "l_score": 0,
+      "r_score": 0,
+      "goals": [],
+      "possession": {
+        "left_ball": 15.8,
+        "right_ball": 23.4,
+        "loose": 60.9
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "AGENT_LEFT 0-0 AGENT_RIGHT",
+        "cycles": 1529
+      },
+      "duration_sec": 50.3,
+      "replay": "2026-10-29_16-05-35_AGENT_LEFT_vs_AGENT_RIGHT.rcg"
+    },
+    {
+      "series": "SELF_PLAY",
+      "match_num": 7,
+      "left_team": "AGENT_LEFT",
+      "right_team": "AGENT_RIGHT",
+      "score_str": "AGENT_RIGHT 0-1 AGENT_LEFT",
+      "l_score": 0,
+      "r_score": 1,
+      "goals": [
+        {
+          "cycle": 1160,
+          "side": "r",
+          "team": "AGENT_RIGHT"
+        }
+      ],
+      "possession": {
+        "left_ball": 11.4,
+        "right_ball": 24.9,
+        "loose": 63.7
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "AGENT_RIGHT 0-1 AGENT_LEFT",
+        "cycles": 1579
+      },
+      "duration_sec": 50.3,
+      "replay": "2026-10-29_16-06-28_AGENT_LEFT_vs_AGENT_RIGHT.rcg"
+    },
+    {
+      "series": "SELF_PLAY",
+      "match_num": 8,
+      "left_team": "AGENT_LEFT",
+      "right_team": "AGENT_RIGHT",
+      "score_str": "AGENT_RIGHT 1-2 AGENT_LEFT",
+      "l_score": 1,
+      "r_score": 2,
+      "goals": [
+        {
+          "cycle": 139,
+          "side": "l",
+          "team": "AGENT_LEFT"
+        },
+        {
+          "cycle": 275,
+          "side": "r",
+          "team": "AGENT_RIGHT"
+        },
+        {
+          "cycle": 1485,
+          "side": "r",
+          "team": "AGENT_RIGHT"
+        }
+      ],
+      "possession": {
+        "left_ball": 15.0,
+        "right_ball": 16.7,
+        "loose": 68.3
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "AGENT_RIGHT 1-2 AGENT_LEFT",
+        "cycles": 1709
+      },
+      "duration_sec": 50.3,
+      "replay": "2026-10-29_16-07-21_AGENT_LEFT_vs_AGENT_RIGHT.rcg"
+    },
+    {
+      "series": "SELF_PLAY",
+      "match_num": 9,
+      "left_team": "AGENT_LEFT",
+      "right_team": "AGENT_RIGHT",
+      "score_str": "AGENT_LEFT 1-2 AGENT_RIGHT",
+      "l_score": 1,
+      "r_score": 2,
+      "goals": [
+        {
+          "cycle": 701,
+          "side": "r",
+          "team": "AGENT_RIGHT"
+        },
+        {
+          "cycle": 1270,
+          "side": "l",
+          "team": "AGENT_LEFT"
+        },
+        {
+          "cycle": 1446,
+          "side": "r",
+          "team": "AGENT_RIGHT"
+        }
+      ],
+      "possession": {
+        "left_ball": 15.0,
+        "right_ball": 19.6,
+        "loose": 65.4
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "AGENT_LEFT 1-2 AGENT_RIGHT",
+        "cycles": 1709
+      },
+      "duration_sec": 55.3,
+      "replay": "2026-10-29_16-08-13_AGENT_LEFT_vs_AGENT_RIGHT.rcg"
+    },
+    {
+      "series": "SELF_PLAY",
+      "match_num": 10,
+      "left_team": "AGENT_LEFT",
+      "right_team": "AGENT_RIGHT",
+      "score_str": "AGENT_LEFT 1-0 AGENT_RIGHT",
+      "l_score": 1,
+      "r_score": 0,
+      "goals": [
+        {
+          "cycle": 603,
+          "side": "l",
+          "team": "AGENT_LEFT"
+        }
+      ],
+      "possession": {
+        "left_ball": 16.0,
+        "right_ball": 24.0,
+        "loose": 59.9
+      },
+      "validation": {
+        "valid": true,
+        "official_score": "AGENT_LEFT 1-0 AGENT_RIGHT",
+        "cycles": 1579
+      },
+      "duration_sec": 50.3,
+      "replay": "2026-10-29_16-09-11_AGENT_LEFT_vs_AGENT_RIGHT.rcg"
+    }
+  ]
+}

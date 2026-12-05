@@ -1,0 +1,377 @@
+[
+  {
+    "match_num": 1,
+    "left_team": "FULL",
+    "right_team": "FINAL_IMPROV",
+    "l_goals": 5,
+    "r_goals": 0,
+    "score_str": "FULL 5-0 FINAL_IMPROV",
+    "goals": [
+      {
+        "cycle": 118,
+        "side": "l",
+        "team": "FULL"
+      },
+      {
+        "cycle": 345,
+        "side": "l",
+        "team": "FULL"
+      },
+      {
+        "cycle": 689,
+        "side": "l",
+        "team": "FULL"
+      },
+      {
+        "cycle": 1124,
+        "side": "l",
+        "team": "FULL"
+      },
+      {
+        "cycle": 1481,
+        "side": "l",
+        "team": "FULL"
+      }
+    ],
+    "possession": {
+      "left_ball": 13.6,
+      "right_ball": 17.2,
+      "loose": 69.1
+    },
+    "validation": {
+      "valid": true,
+      "official_score": "FULL 5-0 FINAL_IMPROV",
+      "cycles": 1809
+    },
+    "duration_sec": 46.3,
+    "replay": "2026-11-21_19-26-21_FINAL_IMPROV_vs_FULL.rcg"
+  },
+  {
+    "match_num": 2,
+    "left_team": "FINAL_IMPROV",
+    "right_team": "FULL",
+    "l_goals": 0,
+    "r_goals": 2,
+    "score_str": "FINAL_IMPROV 0-2 FULL",
+    "goals": [
+      {
+        "cycle": 365,
+        "side": "r",
+        "team": "FULL"
+      },
+      {
+        "cycle": 1389,
+        "side": "r",
+        "team": "FULL"
+      }
+    ],
+    "possession": {
+      "left_ball": 25.2,
+      "right_ball": 16.1,
+      "loose": 58.6
+    },
+    "validation": {
+      "valid": true,
+      "official_score": "FINAL_IMPROV 0-2 FULL",
+      "cycles": 1689
+    },
+    "duration_sec": 50.3,
+    "replay": "2026-11-21_19-27-09_FULL_vs_FINAL_IMPROV.rcg"
+  },
+  {
+    "match_num": 3,
+    "left_team": "FULL",
+    "right_team": "FINAL_IMPROV",
+    "l_goals": 4,
+    "r_goals": 0,
+    "score_str": "FULL 4-0 FINAL_IMPROV",
+    "goals": [
+      {
+        "cycle": 113,
+        "side": "l",
+        "team": "FULL"
+      },
+      {
+        "cycle": 616,
+        "side": "l",
+        "team": "FULL"
+      },
+      {
+        "cycle": 1005,
+        "side": "l",
+        "team": "FULL"
+      },
+      {
+        "cycle": 1309,
+        "side": "l",
+        "team": "FULL"
+      }
+    ],
+    "possession": {
+      "left_ball": 13.3,
+      "right_ball": 25.8,
+      "loose": 60.8
+    },
+    "validation": {
+      "valid": true,
+      "official_score": "FULL 4-0 FINAL_IMPROV",
+      "cycles": 1879
+    },
+    "duration_sec": 50.3,
+    "replay": "2026-11-21_19-28-02_FINAL_IMPROV_vs_FULL.rcg"
+  },
+  {
+    "match_num": 4,
+    "left_team": "FULL",
+    "right_team": "FINAL_IMPROV",
+    "l_goals": 2,
+    "r_goals": 0,
+    "score_str": "FULL 2-0 FINAL_IMPROV",
+    "goals": [
+      {
+        "cycle": 193,
+        "side": "l",
+        "team": "FULL"
+      },
+      {
+        "cycle": 430,
+        "side": "l",
+        "team": "FULL"
+      }
+    ],
+    "possession": {
+      "left_ball": 12.2,
+      "right_ball": 21.8,
+      "loose": 66.0
+    },
+    "validation": {
+      "valid": true,
+      "official_score": "FULL 2-0 FINAL_IMPROV",
+      "cycles": 1629
+    },
+    "duration_sec": 50.3,
+    "replay": "2026-11-21_19-28-54_FULL_vs_FINAL_IMPROV.rcg"
+  },
+  {
+    "match_num": 5,
+    "left_team": "FULL",
+    "right_team": "FINAL_IMPROV",
+    "l_goals": 3,
+    "r_goals": 0,
+    "score_str": "FULL 3-0 FINAL_IMPROV",
+    "goals": [
+      {
+        "cycle": 119,
+        "side": "l",
+        "team": "FULL"
+      },
+      {
+        "cycle": 581,
+        "side": "l",
+        "team": "FULL"
+      },
+      {
+        "cycle": 1490,
+        "side": "l",
+        "team": "FULL"
+      }
+    ],
+    "possession": {
+      "left_ball": 18.8,
+      "right_ball": 14.4,
+      "loose": 66.7
+    },
+    "validation": {
+      "valid": true,
+      "official_score": "FULL 3-0 FINAL_IMPROV",
+      "cycles": 1740
+    },
+    "duration_sec": 50.3,
+    "replay": "2026-11-21_19-29-47_FINAL_IMPROV_vs_FULL.rcg"
+  },
+  {
+    "match_num": 6,
+    "left_team": "FINAL_IMPROV",
+    "right_team": "FULL",
+    "l_goals": 1,
+    "r_goals": 1,
+    "score_str": "FINAL_IMPROV 1-1 FULL",
+    "goals": [
+      {
+        "cycle": 216,
+        "side": "r",
+        "team": "FULL"
+      },
+      {
+        "cycle": 1297,
+        "side": "l",
+        "team": "FINAL_IMPROV"
+      }
+    ],
+    "possession": {
+      "left_ball": 20.1,
+      "right_ball": 16.2,
+      "loose": 63.7
+    },
+    "validation": {
+      "valid": true,
+      "official_score": "FINAL_IMPROV 1-1 FULL",
+      "cycles": 1659
+    },
+    "duration_sec": 50.3,
+    "replay": "2026-11-21_19-30-39_FULL_vs_FINAL_IMPROV.rcg"
+  },
+  {
+    "match_num": 7,
+    "left_team": "FINAL_IMPROV",
+    "right_team": "FULL",
+    "l_goals": 0,
+    "r_goals": 3,
+    "score_str": "FINAL_IMPROV 0-3 FULL",
+    "goals": [
+      {
+        "cycle": 385,
+        "side": "r",
+        "team": "FULL"
+      },
+      {
+        "cycle": 703,
+        "side": "r",
+        "team": "FULL"
+      },
+      {
+        "cycle": 870,
+        "side": "r",
+        "team": "FULL"
+      }
+    ],
+    "possession": {
+      "left_ball": 12.2,
+      "right_ball": 26.3,
+      "loose": 61.5
+    },
+    "validation": {
+      "valid": true,
+      "official_score": "FINAL_IMPROV 0-3 FULL",
+      "cycles": 1799
+    },
+    "duration_sec": 50.3,
+    "replay": "2026-11-21_19-31-32_FINAL_IMPROV_vs_FULL.rcg"
+  },
+  {
+    "match_num": 8,
+    "left_team": "FULL",
+    "right_team": "FINAL_IMPROV",
+    "l_goals": 1,
+    "r_goals": 0,
+    "score_str": "FULL 1-0 FINAL_IMPROV",
+    "goals": [
+      {
+        "cycle": 120,
+        "side": "l",
+        "team": "FULL"
+      }
+    ],
+    "possession": {
+      "left_ball": 21.5,
+      "right_ball": 11.9,
+      "loose": 66.6
+    },
+    "validation": {
+      "valid": true,
+      "official_score": "FULL 1-0 FINAL_IMPROV",
+      "cycles": 1639
+    },
+    "duration_sec": 50.3,
+    "replay": "2026-11-21_19-32-24_FULL_vs_FINAL_IMPROV.rcg"
+  },
+  {
+    "match_num": 9,
+    "left_team": "FULL",
+    "right_team": "FINAL_IMPROV",
+    "l_goals": 3,
+    "r_goals": 2,
+    "score_str": "FULL 3-2 FINAL_IMPROV",
+    "goals": [
+      {
+        "cycle": 260,
+        "side": "r",
+        "team": "FINAL_IMPROV"
+      },
+      {
+        "cycle": 388,
+        "side": "l",
+        "team": "FULL"
+      },
+      {
+        "cycle": 558,
+        "side": "l",
+        "team": "FULL"
+      },
+      {
+        "cycle": 708,
+        "side": "r",
+        "team": "FINAL_IMPROV"
+      },
+      {
+        "cycle": 1288,
+        "side": "l",
+        "team": "FULL"
+      }
+    ],
+    "possession": {
+      "left_ball": 11.4,
+      "right_ball": 21.6,
+      "loose": 67.0
+    },
+    "validation": {
+      "valid": true,
+      "official_score": "FULL 3-2 FINAL_IMPROV",
+      "cycles": 1899
+    },
+    "duration_sec": 50.3,
+    "replay": "2026-11-21_19-33-17_FINAL_IMPROV_vs_FULL.rcg"
+  },
+  {
+    "match_num": 10,
+    "left_team": "FULL",
+    "right_team": "FINAL_IMPROV",
+    "l_goals": 3,
+    "r_goals": 1,
+    "score_str": "FULL 3-1 FINAL_IMPROV",
+    "goals": [
+      {
+        "cycle": 276,
+        "side": "l",
+        "team": "FULL"
+      },
+      {
+        "cycle": 633,
+        "side": "r",
+        "team": "FINAL_IMPROV"
+      },
+      {
+        "cycle": 1085,
+        "side": "l",
+        "team": "FULL"
+      },
+      {
+        "cycle": 1234,
+        "side": "l",
+        "team": "FULL"
+      }
+    ],
+    "possession": {
+      "left_ball": 15.1,
+      "right_ball": 25.0,
+      "loose": 59.9
+    },
+    "validation": {
+      "valid": true,
+      "official_score": "FULL 3-1 FINAL_IMPROV",
+      "cycles": 1909
+    },
+    "duration_sec": 50.3,
+    "replay": "2026-11-21_19-34-09_FULL_vs_FINAL_IMPROV.rcg"
+  }
+]

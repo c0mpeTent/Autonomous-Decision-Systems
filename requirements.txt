@@ -1,0 +1,10 @@
+# Core scientific & numerical stack
+numpy>=1.24.0
+scipy==1.14.1
+
+# Multi-agent simulation & geometry (Module 1: adversarial-multiagent)
+grpcio==1.65.4
+grpcio-tools==1.65.4
+pyrusgeom==0.1.2
+psutil==5.8.0
+Nuitka==2.5

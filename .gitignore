@@ -1,0 +1,20 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Simulator logs & generated binaries
+adversarial-multiagent/simulator/logs/
+adversarial-multiagent/simulator/runlogs/
+adversarial-multiagent/simulator/peer-state/
+adversarial-multiagent/simulator/scratch/
+adversarial-multiagent/simulator/scripts/proxy/
+adversarial-multiagent/simulator/scripts/rcssserver/
+adversarial-multiagent/simulator/scripts/binary/
+adversarial-multiagent/simulator/service_pb2.py
+adversarial-multiagent/simulator/service_pb2.pyi
+adversarial-multiagent/simulator/service_pb2_grpc.py
+adversarial-multiagent/agent/benchmarks/logs/
