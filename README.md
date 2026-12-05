@@ -114,25 +114,62 @@ pip install -r requirements.txt
 *(Python `3.10+` is supported for Module 2; `Python >= 3.11` is required by the Module 1 `py2d` simulator harness.)*
 
 ### 2. Module 1: Simulator Binaries & Match Execution
+
+**On macOS (Apple Silicon):**
 ```bash
-cd adversarial-multiagent/simulator
+cd adversarial-multiagent/simulator/scripts
+bash ./download-binaries-macos.sh
+cd ..
+```
 
-# Download rcssserver & proxy binaries (macOS Apple Silicon)
-cd scripts && ./download-binaries-macos.sh && cd ..
+**On Linux (`x86_64`, `glibc >= 2.29`):**
+```bash
+cd adversarial-multiagent/simulator/scripts
+./download-rcssserver.sh
+./download-proxy.sh
+cd rcssserver && ./rcssserver --appimage-extract && cd ..
+cd proxy
+for b in sample_player sample_coach sample_trainer; do
+    mkdir -p extract_$b && cd extract_$b
+    ../$b --appimage-extract >/dev/null
+    cd ..
+    mv $b $b.AppImage
+    ln -s extract_$b/squashfs-root/AppRun $b
+done
+cd ../..
+```
 
-# (Or on x86_64 Linux: run ./download-rcssserver.sh and ./download-proxy.sh inside scripts/)
-
-# Generate gRPC stubs and verify environment
+**Generate gRPC Stubs & Verify Setup (`adversarial-multiagent/simulator/`):**
+```bash
 ./generate.sh
+python -c "import service_pb2_grpc; print('ok')"
 python a3.py doctor
+```
 
-# Run a live match against HELIOS (FULL)
+**Run Matches & Benchmarks:**
+```bash
+# Single match vs HELIOS (FULL)
 python a3.py match AGENT FULL --left ../agent/agent.py:Agent1 --right full
 
-# Run the automated 10-match benchmark suite
-python scripts/run_improv_10_vs_full.py
+# Single match vs baseline STARTER agent
+python a3.py match AGENT STARTER --left ../agent/agent.py:Agent1 --right starter
 
-# Visualize the latest replay or inspect per-cycle decision telemetry
+# Self-play mirror match
+python a3.py match TEAM_L TEAM_R --left ../agent/agent.py:Agent1 --right ../agent/agent.py:Agent1
+
+# Automated 10-match alternating benchmark vs FULL + kinematic .rcg analyzer
+python scripts/run_improv_10_vs_full.py
+python scripts/analyze_10_vs_full.py
+```
+
+**Inspect, Validate & Visualize Replays:**
+```bash
+# Launch visual 2D viewer on the most recent match (or pass logs/<replay>.rcg)
 python a3.py watch
-python a3.py why -t AGENT --possession
+
+# Validate match legality & official scoreline
+python a3.py validate logs/<replay_file>.rcg
+
+# Inspect decision distribution, pass breakdown, and ball possession
+python a3.py why -t AGENT --possession --passes
 ```
